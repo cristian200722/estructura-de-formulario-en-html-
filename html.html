@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIO PARCIAL</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: aquamarine;
+        }
+        h1 {
+            text-align: center;
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h2 {
+            text-align: center;
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+</body>
+   
+</head>
+<body>
+    <h1>FORMULARIO DE INSCRIPCION</h1>
+    <h2>complete todos los datos correctamente</h2>
+     <table border="1" align="center" style="color: black; background-color: lightgray;">
+
+      <table=border align="center" STYLE="width: 600px">
+        <thead style="background-color: blueviolet;">
+            <tr> 
+      <th colspan="2" style="text-align:center; ">Datos Personales</th>
+    
+        <tr>
+        </thead>
+        <tbody style="background-color: cadetblue;">
+        <tr> 
+            <td><label for="nombre">nombre</label></td>
+            <td><input type="text"name = "nombre" id="nombre"></td>
+            </tr>
+            <tr>
+                <td><label for="apellido">apellido</label></td>
+                <td><input type="text" name="apellido" id="apellido"></td>
+            </tr>
+            <tr>
+                <td><label for="documento">documento</label></td>
+                <td><input type="text" name="documento" id="documento"></td>
+            </tr>
+        </tbody>
+<thead style="background-color: blueviolet;">
+    <tr>
+        <th colspan="2" style="text-align:center;">informacion academica</th>
+    </tr>
+</thead>
+<tbody style="background-color: cadetblue;">
+
+    <tr>
+        <td><label for="curso">curso</label></td>
+        <td><select name="curso" id="curso">
+            <option value="programacion web">programacion web</option>
+            <option value="base de datos">Base de Datos</option>
+            <option value="redes de datos">Redes de Datos</option>
+        </select></td>
+    </tr>
+    <tr>
+        <td><label for="jornada">jornada</label></td>
+        <td><input type="radio" name="jornada" id="jornada" value="mañana">
+            <label for="jornada">mañana</label>
+            <br>
+            <input type="radio" name="jornada" id="jornada" value="tarde">
+            <label for="jornada">tarde</label>
+            <br>
+            
+            <input type="radio" name="jornada" id="jornada" value="noche">
+            <label for="jornada">noche</label>
+        </td>
+    </tr>
+</tbody>
+<thead style="background-color: blueviolet;">
+    <tr>
+        <th colspan="2" style="text-align:center;">habilidades</th>
+        </tr>
+</thead>
+<tbody style="background-color: cadetblue;">
+    <tr>
+        <td><label for="habilidades">habilidades</label></td>
+        <td><input type="radio" name="habilidades" id="habilidades" value="trabajo en equipo">
+            <label for="habilidades">programacion web</label>
+            <br>
+            <input type="radio" name="habilidades" id="habilidades" value="comunicacion">
+            <label for="habilidades">diseño</label>
+            <br>
+            <input type="radio" name="habilidades" id="habilidades" value="liderazgo">
+            <label for="habilidades">edicion de video</label>
+            <br>
+             <input type="radio" name="habilidades" id="habilidades" value="liderazgo">
+             <label for="habilidades">trabajo en equipo</label>
+        </td>
+  
+    </tr>
+</tbody>
+<thead style="background-color: blueviolet;">
+    <tr>
+        <th colspan="2" style="text-align:center;">informacion adicional</th>
+    </tr>
+</thead>
+<tbody style="background-color: cadetblue;">
+    <tr>
+        <td><label for="informacion">fecha de nacimiento</label></td>
+        <td><input type="date" name="informacion" id="informacion"></td>
+    </tr>
+    <tr>
+        <td><label for="informacion">telefono</label></td>
+        <td><input type="tel" name="informacion" id="informacion"></td>
+    </tr>
+    <tr>
+        <td><label for="informacion">comentarios</label></td>
+        <td><textarea name="informacion" id="informacion" cols="30" rows="5"></textarea></td>
+    </tr>
+   
+</tbody>
+
+<tr>
+    <td colspan="2" style="text-align:center;">
+        <input type="submit" value="enviar datos">
+        <input type="reset" value="borrar datos">
+    </td>
+</tr>
+     </table>
+</body>
+</html>
